@@ -1,0 +1,26 @@
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.210.170.51:3000
+- Environments: .env.local
+✓ Ready in 445ms
+
+ GET / 500 in 1841ms (next.js: 1705ms, application-code: 136ms)
+ GET / 500 in 29ms (next.js: 18ms, application-code: 10ms)
+✓ Compiled in 148ms
+ GET / 200 in 957ms (next.js: 202ms, application-code: 755ms)
+ GET /api/auth/session 405 in 1316ms (next.js: 1298ms, application-code: 18ms)
+ POST /api/auth/_log 405 in 14ms (next.js: 8ms, application-code: 6ms)
+ GET / 200 in 501ms (next.js: 48ms, application-code: 453ms)
+ GET / 200 in 330ms (next.js: 63ms, application-code: 266ms)
+ GET / 200 in 331ms (next.js: 95ms, application-code: 236ms)
+ GET / 200 in 399ms (next.js: 7ms, application-code: 393ms)
+ GET / 200 in 342ms (next.js: 8ms, application-code: 334ms)
+ GET / 200 in 343ms (next.js: 34ms, application-code: 309ms)
+ GET / 200 in 375ms (next.js: 36ms, application-code: 339ms)
+ GET / 200 in 265ms (next.js: 66ms, application-code: 199ms)
+ GET / 200 in 266ms (next.js: 83ms, application-code: 183ms)
+ GET / 200 in 316ms (next.js: 2ms, application-code: 314ms)
+ GET / 200 in 275ms (next.js: 32ms, application-code: 243ms)
+ GET / 200 in 278ms (next.js: 8ms, application-code: 270ms)
+ GET / 200 in 161ms (next.js: 51ms, application-code: 110ms)
+[?25h
